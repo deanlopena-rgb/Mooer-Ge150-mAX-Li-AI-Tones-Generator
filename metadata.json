@@ -1,0 +1,6 @@
+{
+  "name": "GE150 MAX Tone Studio",
+  "description": "Mooer GE150 Max Li desktop preset editor and AI audio/video guitar tone cloning studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
